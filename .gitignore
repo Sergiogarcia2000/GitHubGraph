@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build & WXT generated outputs
+.wxt/
+.output/
+dist/
+*.zip
+*.xpi
+*.crx
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & test artifacts
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
